@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle Rental System Dashboard</title>
+  <style>
+    /* Basic page styling */
+    body {
+      display: flex;
+      font-family: Arial, sans-serif;
+      background-color: rgb(255, 255, 255);
+      margin: 0;
+    }
+
+    .sidebar {
+      width: 20%; /* Maintain the sidebar width */
+      background-color: #000000; /* Sidebar background color */
+      color: #ffffff; /* Sidebar text color */
+      padding: 20px;
+      position: fixed; /* Keeps the sidebar fixed */
+      height: 100%; /* Full height of the viewport */
+      top: 0; /* Position it at the top */
+      left: 0; /* Position it on the left */
+      z-index: 1000; /* Ensure it's above other content */
+    }
+
+    .sidebar ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0; /* Remove default margin */
+    }
+
+    .sidebar li {
+      margin: 30px 0;
+      cursor: pointer;
+      padding: 10px;
+      background-color: #ff048a; /* Menu item background color */
+      text-align: center;
+      border-radius: 15px;
+      transition: background-color 0.3s ease; /* Smooth hover transition */
+    }
+
+    .sidebar li:hover {
+      background-color: #555; /* Hover background */
+    }
+
+    .sidebar li a {
+      color: #ffffff;
+      text-decoration: none;
+      display: block; /* Make the links fill the entire list item */
+    }
+
+    .main-content {
+      margin-left: 20%; /* Leave space for the fixed sidebar */
+      width: 80%;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    /* Form styling */
+    .management-form {
+      display: flex;
+      flex-direction: column;
+      align-items: baseline;
+      gap: 20px;
+    }
+
+    .management-form label {
+      width: 100%;
+      display: contents;
+      justify-content: space-between;
+      max-width: 800px;
+    }
+
+    .management-form input[type="text"], 
+    .management-form input[type="date"] {
+      width: 90%;
+      padding: 10px;
+      border-radius: 17px;
+      border: 1px solid #181313;
+    }
+
+    /* Button group styling */
+    .button-group {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      width: 90%;
+    }
+
+    .button-group button {
+      flex: 1;
+      padding: 10px;
+      border-radius: 20px;
+      border: none;
+      background-color: #000000;
+      color: rgb(250, 250, 250);
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .button-group button:hover {
+      background-color: #0056b3;
+    }
+
+    .content-section {
+      display: none;
+    }
+
+    #dashboard-section {
+      display: block;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Dashboard</h2>
+    <ul>
+      <li><a href="dashboard.php" id="dashboard">Dashboard</a></li>
+      <li><a href="vehicle_mang.php" id="vehicle">Vehicle</a></li>
+      <li><a href="customer_mang.php" id="customer">Customer</a></li>
+      <li><a href="rental_mang.php" id="rental">Rental</a></li>
+      <li><a href="logout.php" id="logout">Logout</a></li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+  
+    <!-- Add your main content here -->
+  </div>
+
+</body>
+</html>
